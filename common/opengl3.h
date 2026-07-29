@@ -7,6 +7,7 @@
 #include "float3.h"
 #include "float2.h"
 
+#include <cstdint>
 #include <string>
 #include <unordered_map>
 #include <vector>
