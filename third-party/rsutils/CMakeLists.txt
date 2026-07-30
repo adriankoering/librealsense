@@ -1,6 +1,6 @@
 # License: Apache 2.0. See LICENSE file in root directory.
 # Copyright(c) 2022 Intel Corporation. All Rights Reserved.
-cmake_minimum_required(VERSION 3.8.0)  # source_group(TREE)
+cmake_minimum_required(VERSION 3.20.0)  # source_group(TREE)
 project( rsutils )
 
 add_library( ${PROJECT_NAME} STATIC "" )
@@ -101,4 +101,3 @@ install( TARGETS ${PROJECT_NAME}
 if( BUILD_PYTHON_BINDINGS )
     add_subdirectory( py )
 endif()
-

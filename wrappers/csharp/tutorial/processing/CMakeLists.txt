@@ -1,12 +1,12 @@
-cmake_minimum_required( VERSION 3.8.0 )
+cmake_minimum_required( VERSION 3.20.0 )
 
 project(cs-tutorial-processing)
 
-add_executable(${PROJECT_NAME} 
+add_executable(${PROJECT_NAME}
 	Program.cs
 	Window.xaml
 	Window.xaml.cs
-	
+
 	Properties/AssemblyInfo.cs
 )
 

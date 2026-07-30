@@ -124,7 +124,7 @@ struct BatteryState_
      enum { POWER_SUPPLY_TECHNOLOGY_LIFE = 4u };
      enum { POWER_SUPPLY_TECHNOLOGY_NICD = 5u };
      enum { POWER_SUPPLY_TECHNOLOGY_LIMN = 6u };
- 
+
 
   typedef std::shared_ptr< ::sensor_msgs::BatteryState_<ContainerAllocator> > Ptr;
   typedef std::shared_ptr< ::sensor_msgs::BatteryState_<ContainerAllocator> const> ConstPtr;
@@ -138,47 +138,47 @@ typedef std::shared_ptr< ::sensor_msgs::BatteryState const> BatteryStateConstPtr
 
 // constants requiring out of line definition
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
 
-   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -268,7 +268,7 @@ struct Definition< ::sensor_msgs::BatteryState_<ContainerAllocator> >
   {
     return "\n\
 # Constants are chosen to match the enums in the linux kernel\n\
-# defined in include/linux/power_supply.h as of version 3.7\n\
+# defined in include/linux/power_supply.h as of VERSION 3.20\n\
 # The one difference is for style reasons the constants are\n\
 # all uppercase not mixed case.\n\
 \n\

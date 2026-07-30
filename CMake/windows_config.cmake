@@ -1,5 +1,5 @@
 message(STATUS "Setting Windows configurations")
-cmake_minimum_required(VERSION 3.6.0) #Required by list(FILTER ...
+cmake_minimum_required(VERSION 3.20.0) #Required by list(FILTER ...
 config_crt()
 
 macro(os_set_flags)
@@ -46,7 +46,7 @@ macro(os_set_flags)
     set(DOTNET_VERSION_LIBRARY "3.5" CACHE STRING ".Net Version, defaulting to '3.5', the Unity wrapper currently supports only .NET 3.5")
     set(DOTNET_VERSION_EXAMPLES "4.0" CACHE STRING ".Net Version, defaulting to '4.0'")
 
-    # Windows.h will define the min/max macros which will 
+    # Windows.h will define the min/max macros which will
     # collide with std's min/max templates, which we want to use.
     add_definitions(-DNOMINMAX)
 endmacro()

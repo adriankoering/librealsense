@@ -1,4 +1,4 @@
-cmake_minimum_required( VERSION 3.8.0 )
+cmake_minimum_required( VERSION 3.20.0 )
 
 project(LANGUAGES CSharp)
 include(CSharpUtilities)
@@ -11,4 +11,3 @@ add_subdirectory(tutorial/processing)
 add_subdirectory(tutorial/software-dev)
 add_subdirectory(tutorial/d400-occ)
 add_subdirectory(tutorial/load-json)
-

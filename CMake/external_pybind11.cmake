@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.6)
+cmake_minimum_required(VERSION 3.20)
 include(ExternalProject)
 
 
@@ -36,7 +36,7 @@ function(get_pybind11)
                     -DPYTHON_EXECUTABLE=${PYTHON_EXECUTABLE}
                     -DBUILD_SHARED_LIBS=OFF
                     # Suppress warnings that are meant for the author of the CMakeLists.txt files
-                    -Wno-dev   
+                    -Wno-dev
                     # Just in case!
                     -DPYBIND11_INSTALL=OFF
                     -DPYBIND11_TEST=OFF
@@ -87,9 +87,9 @@ get_pybind11()
 # Must be declared after pybind11 configuration above
 function( pybind11_add_module project_name library_type ...)
 
-    # message( STATUS "adding python module --> ${project_name}" 
-    
-    # "_pybind11_add_module" is calling the origin pybind11 function    
+    # message( STATUS "adding python module --> ${project_name}"
+
+    # "_pybind11_add_module" is calling the origin pybind11 function
     _pybind11_add_module( ${ARGV})
 
     # Force Pybind11 not to share pyrealsense2 resources with other pybind modules.
@@ -97,5 +97,5 @@ function( pybind11_add_module project_name library_type ...)
     # (workaround for RS5-10582; see also https://github.com/pybind/pybind11/issues/2898)
     # NOTE: this workaround seems to be needed for debug compilations only
     target_compile_definitions( ${project_name} PRIVATE -DPYBIND11_COMPILER_TYPE=\"_${project_name}_abi\" )
-    
+
 endfunction()

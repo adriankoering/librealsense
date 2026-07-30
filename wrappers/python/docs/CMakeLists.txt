@@ -1,5 +1,5 @@
 #  minimum required cmake version: 3.1.0
-cmake_minimum_required(VERSION 3.1.0)
+cmake_minimum_required(VERSION 3.20.0)
 
 project(RealsensePythonDocs)
 
@@ -10,32 +10,32 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS 1)
 
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/CMake")
 find_package(Sphinx REQUIRED)
- 
+
 if(NOT DEFINED SPHINX_THEME)
 	set(SPHINX_THEME default)
 endif()
- 
+
 if(NOT DEFINED SPHINX_THEME_DIR)
 	set(SPHINX_THEME_DIR)
 endif()
- 
+
 # configured documentation tools and intermediate build results
 set(BINARY_BUILD_DIR "${CMAKE_CURRENT_BINARY_DIR}/_build")
- 
+
 # Sphinx cache with pickled ReST documents
 set(SPHINX_CACHE_DIR "${CMAKE_CURRENT_BINARY_DIR}/_doctrees")
- 
+
 # HTML output directory
 set(SPHINX_HTML_DIR "${CMAKE_CURRENT_BINARY_DIR}/html")
 
 # Sphinx Template directory
 set(SPHINX_TEMPLATE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/_templates")
- 
+
 configure_file(
 	"${CMAKE_CURRENT_SOURCE_DIR}/conf.py.in"
 	"${BINARY_BUILD_DIR}/conf.py"
 	@ONLY)
- 
+
 add_custom_target(pyrealsense2_docs ALL
 	${SPHINX_EXECUTABLE}
 		-q -b html

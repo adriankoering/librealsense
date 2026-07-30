@@ -1,8 +1,8 @@
-cmake_minimum_required( VERSION 3.8.0 )
+cmake_minimum_required( VERSION 3.20.0 )
 
 project(cs-tutorial-depth)
 
-add_executable(${PROJECT_NAME} 
+add_executable(${PROJECT_NAME}
 	Program.cs
 	Properties/AssemblyInfo.cs
 )
